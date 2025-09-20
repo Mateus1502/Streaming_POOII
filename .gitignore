@@ -1,0 +1,132 @@
+# Arquivos de compilação do Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+build/
+
+# Arquivos do Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Arquivos de IDE
+## STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+## IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+## NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+## VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+## Eclipse
+.metadata/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+
+# Arquivos de sistema
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Arquivos de aplicação
+application.properties
+application-dev.properties
+!src/main/resources/application.properties
+!src/main/resources/application-dev.properties
+
+# Banco de dados H2 (se estiver usando)
+*.h2.db
+*.mv.db
+
+# Arquivos temporários
+tmp/
+temp/
+
+# Arquivos do sistema operacional
+# Windows
+[Tt]humbs.db
+$RECYCLE.BIN/
+# Mac
+.AppleDouble
+.LSOverride
+# Linux
+*~
+
+# Arquivos de dependências
+**/node_modules/
+**/bower_components/
+
+# Arquivos de cobertura de testes
+jacoco.exec
+*.jacoco
+.coverage/
+coverage/
+
+# Arquivos do Gradle (se não estiver usando Maven)
+.gradle/
+**/build/
+
+# Arquivos do Docker
+docker-compose.override.yml
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arquivos de cache
+.cache/
+.parcel-cache/
+
+# Arquivos de licenças
+LICENSE-THIRD-PARTY
