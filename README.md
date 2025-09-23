@@ -1,1 +1,1 @@
-! [POOII.jpeg]] (Diagrama)
+! [POOII.jpeg](Diagrama)
