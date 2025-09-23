@@ -20,6 +20,15 @@ public class Perfil {
             foreignKey = @ForeignKey(name = "fk_perfil_usuario"))
     private Usuario usuario;
 
+    // Construtor vazio (necessário para o Hibernate)
+    public Perfil() {}
+
+    // Construtor com todos os atributos
+    public Perfil(String nomePerfil, Usuario usuario) {
+        this.nomePerfil = nomePerfil;
+        this.usuario = usuario;
+    }
+
     // Getters e Setters
     public Integer getId() {
         return id;

@@ -5,6 +5,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Entity
+@Table(name = "video")
 public class Video {
 
     @Id
@@ -12,16 +13,26 @@ public class Video {
     private Long id;
 
     private String titulo;
-
     private String descricao;
-
     private int duracao;
 
-    @Column(name = "categoria_id", nullable = false)
-    private int categoriaId;
+    @ManyToOne
+    @JoinColumn(name = "categoria_id", nullable = false)
+    private Categoria categoria;
 
-    @OneToMany(mappedBy = "video", cascade = CascadeType.ALL, orphanRemoval = true)
+    @OneToMany(mappedBy = "video", cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.EAGER)
     private List<Visualizacao> visualizacoes = new ArrayList<>();
+
+    // Construtor vazio (necessário para o Hibernate)
+    public Video() {}
+
+    // Construtor com todos os atributos
+    public Video(String titulo, String descricao, int duracao, Categoria categoria) {
+        this.titulo = titulo;
+        this.descricao = descricao;
+        this.duracao = duracao;
+        this.categoria = categoria;
+    }
 
     // Getters e Setters
     public Long getId() {
@@ -52,15 +63,19 @@ public class Video {
         this.duracao = duracao;
     }
 
-    public int getCategoriaId() {
-        return categoriaId;
+    public Categoria getCategoria() {
+        return categoria;
     }
 
-    public void setCategoriaId(int categoriaId) {
-        this.categoriaId = categoriaId;
+    public void setCategoria(Categoria categoria) {
+        this.categoria = categoria;
     }
 
     public List<Visualizacao> getVisualizacoes() {
         return visualizacoes;
+    }
+
+    public void setVisualizacoes(List<Visualizacao> visualizacoes) {
+        this.visualizacoes = visualizacoes;
     }
 }

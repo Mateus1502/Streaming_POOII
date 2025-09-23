@@ -25,6 +25,17 @@ public class Usuario {
     @Column(name = "data_cadastro", nullable = false)
     private LocalDateTime dataCadastro;
 
+    // Construtor vazio (necessário para o Hibernate)
+    public Usuario() {}
+
+    // Construtor com todos os atributos
+    public Usuario(String nome, String email, String senha) {
+        this.nome = nome;
+        this.email = email;
+        this.senha = senha;
+        this.dataCadastro = LocalDateTime.now();
+    }
+
     // Getters e Setters
     public Integer getId() {
         return id;
